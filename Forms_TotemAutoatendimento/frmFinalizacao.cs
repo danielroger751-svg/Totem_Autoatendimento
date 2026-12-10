@@ -6,11 +6,11 @@ using System.Drawing;
 using System.Text;
 using System.Windows.Forms;
 
-namespace Forms_TotemAutoatendimento.NovaPasta
+namespace Forms_TotemAutoatendimento
 {
-    public partial class ControleTotens : UserControl
+    public partial class frmFinalizacao : Form
     {
-        public ControleTotens()
+        public frmFinalizacao()
         {
             InitializeComponent();
         }
