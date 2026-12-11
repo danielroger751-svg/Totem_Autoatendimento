@@ -28,29 +28,29 @@
         /// </summary>
         private void InitializeComponent()
         {
-            picIMG_Categoria = new PictureBox();
-            label1 = new Label();
-            ((System.ComponentModel.ISupportInitialize)picIMG_Categoria).BeginInit();
+            picImagemCategoria = new PictureBox();
+            labNomeCategoria = new Label();
+            ((System.ComponentModel.ISupportInitialize)picImagemCategoria).BeginInit();
             SuspendLayout();
             // 
-            // picIMG_Categoria
+            // picImagemCategoria
             // 
-            picIMG_Categoria.Location = new Point(6, 8);
-            picIMG_Categoria.Name = "picIMG_Categoria";
-            picIMG_Categoria.Size = new Size(60, 46);
-            picIMG_Categoria.TabIndex = 0;
-            picIMG_Categoria.TabStop = false;
+            picImagemCategoria.Location = new Point(12, 8);
+            picImagemCategoria.Name = "picImagemCategoria";
+            picImagemCategoria.Size = new Size(62, 50);
+            picImagemCategoria.TabIndex = 0;
+            picImagemCategoria.TabStop = false;
             // 
-            // label1
+            // labNomeCategoria
             // 
-            label1.AutoSize = true;
-            label1.Font = new Font("Segoe UI Semibold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label1.ForeColor = Color.White;
-            label1.Location = new Point(91, 22);
-            label1.Name = "label1";
-            label1.Size = new Size(51, 21);
-            label1.TabIndex = 1;
-            label1.Text = "label1";
+            labNomeCategoria.AutoSize = true;
+            labNomeCategoria.Font = new Font("Segoe UI", 9.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            labNomeCategoria.ForeColor = Color.White;
+            labNomeCategoria.Location = new Point(110, 30);
+            labNomeCategoria.Name = "labNomeCategoria";
+            labNomeCategoria.Size = new Size(45, 17);
+            labNomeCategoria.TabIndex = 1;
+            labNomeCategoria.Text = "label1";
             // 
             // ctCategoriaLanche
             // 
@@ -58,18 +58,19 @@
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = SystemColors.WindowFrame;
             BorderStyle = BorderStyle.FixedSingle;
-            Controls.Add(label1);
-            Controls.Add(picIMG_Categoria);
+            Controls.Add(labNomeCategoria);
+            Controls.Add(picImagemCategoria);
             Name = "ctCategoriaLanche";
             Size = new Size(178, 63);
-            ((System.ComponentModel.ISupportInitialize)picIMG_Categoria).EndInit();
+            ((System.ComponentModel.ISupportInitialize)picImagemCategoria).EndInit();
             ResumeLayout(false);
             PerformLayout();
         }
 
         #endregion
 
-        private PictureBox picIMG_Categoria;
-        private Label label1;
+
+        private PictureBox picImagemCategoria;
+        private Label labNomeCategoria;
     }
 }

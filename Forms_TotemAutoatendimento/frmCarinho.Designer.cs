@@ -33,10 +33,10 @@
             flowLayoutPanel1 = new FlowLayoutPanel();
             flowLayoutPanel2 = new FlowLayoutPanel();
             BtnVotar_Carrinho = new ReaLTaiizor.Controls.HopeRoundButton();
-            pictureBox2 = new PictureBox();
+            pic = new PictureBox();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             flowLayoutPanel1.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)pictureBox2).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)pic).BeginInit();
             SuspendLayout();
             // 
             // hopeCarrinho
@@ -73,6 +73,7 @@
             flowLayoutPanel1.Name = "flowLayoutPanel1";
             flowLayoutPanel1.Size = new Size(523, 206);
             flowLayoutPanel1.TabIndex = 0;
+            
             // 
             // flowLayoutPanel2
             // 
@@ -99,17 +100,18 @@
             BtnVotar_Carrinho.Text = "Voltar";
             BtnVotar_Carrinho.TextColor = Color.White;
             BtnVotar_Carrinho.WarningColor = Color.FromArgb(230, 162, 60);
+            BtnVotar_Carrinho.Click += BtnVotar_Carrinho_Click;
             // 
-            // pictureBox2
+            // pic
             // 
-            pictureBox2.Dock = DockStyle.Fill;
-            pictureBox2.Image = Properties.Resources._03_carrinho_fundo;
-            pictureBox2.Location = new Point(0, 40);
-            pictureBox2.Name = "pictureBox2";
-            pictureBox2.Size = new Size(800, 410);
-            pictureBox2.SizeMode = PictureBoxSizeMode.StretchImage;
-            pictureBox2.TabIndex = 1;
-            pictureBox2.TabStop = false;
+            pic.Dock = DockStyle.Fill;
+            pic.Image = Properties.Resources._03_carrinho_fundo;
+            pic.Location = new Point(0, 40);
+            pic.Name = "pic";
+            pic.Size = new Size(800, 410);
+            pic.SizeMode = PictureBoxSizeMode.StretchImage;
+            pic.TabIndex = 1;
+            pic.TabStop = false;
             // 
             // frmCarinho
             // 
@@ -120,7 +122,7 @@
             Controls.Add(BtnVotar_Carrinho);
             Controls.Add(flowLayoutPanel2);
             Controls.Add(flowLayoutPanel1);
-            Controls.Add(pictureBox2);
+            Controls.Add(pic);
             Controls.Add(hopeCarrinho);
             FormBorderStyle = FormBorderStyle.None;
             MaximumSize = new Size(1920, 1040);
@@ -131,7 +133,7 @@
             Load += frmCarinho_Load;
             ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
             flowLayoutPanel1.ResumeLayout(false);
-            ((System.ComponentModel.ISupportInitialize)pictureBox2).EndInit();
+            ((System.ComponentModel.ISupportInitialize)pic).EndInit();
             ResumeLayout(false);
         }
 
@@ -142,6 +144,6 @@
         private FlowLayoutPanel flowLayoutPanel1;
         private FlowLayoutPanel flowLayoutPanel2;
         private ReaLTaiizor.Controls.HopeRoundButton BtnVotar_Carrinho;
-        private PictureBox pictureBox2;
+        private PictureBox pic;
     }
 }

@@ -22,9 +22,9 @@ namespace Forms_TotemAutoatendimento
 
         private void Btn_IniciarPedido_Click(object sender, EventArgs e)
         {
-
-           frmMenu Menu = new frmMenu();
-            Menu.Show();
+            this.Hide();
+            var Menu = new frmMenu();
+            Menu.ShowDialog();
 
             this.Close();
         }

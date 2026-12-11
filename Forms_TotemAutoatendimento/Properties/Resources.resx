@@ -130,6 +130,24 @@
   <data name="04_pedido_realizado" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\04_pedido_realizado.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
+  <data name="iconeAcompanhamento" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Img\iconeAcompanhamento.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="iconeBatata" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Img\iconeBatata.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="iconeBebida" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Img\iconeBebida.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="iconeBolo" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Img\iconeBolo.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="IconeCombo" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Img\IconeCombo.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="iconeHanburguer" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Img\iconeHanburguer.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
   <data name="PNG transparente" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Img\PNG transparente.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>

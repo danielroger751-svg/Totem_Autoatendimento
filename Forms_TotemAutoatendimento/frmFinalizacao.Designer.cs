@@ -31,7 +31,7 @@
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(frmFinalizacao));
             hopeFinalizacao = new ReaLTaiizor.Forms.HopeForm();
             picPedido_Finalizado = new PictureBox();
-            hopeRoundButton1 = new ReaLTaiizor.Controls.HopeRoundButton();
+            btnVoltar_Para_Inicio = new ReaLTaiizor.Controls.HopeRoundButton();
             ((System.ComponentModel.ISupportInitialize)picPedido_Finalizado).BeginInit();
             SuspendLayout();
             // 
@@ -62,26 +62,26 @@
             picPedido_Finalizado.TabIndex = 1;
             picPedido_Finalizado.TabStop = false;
             // 
-            // hopeRoundButton1
+            // btnVoltar_Para_Inicio
             // 
-            hopeRoundButton1.BackColor = Color.Transparent;
-            hopeRoundButton1.BackgroundImage = Properties.Resources.Pedido_Finalizado;
-            hopeRoundButton1.BorderColor = Color.FromArgb(220, 223, 230);
-            hopeRoundButton1.ButtonType = ReaLTaiizor.Util.HopeButtonType.Primary;
-            hopeRoundButton1.DangerColor = Color.FromArgb(245, 108, 108);
-            hopeRoundButton1.DefaultColor = Color.FromArgb(255, 255, 255);
-            hopeRoundButton1.Font = new Font("Segoe UI Semibold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            hopeRoundButton1.HoverTextColor = Color.FromArgb(48, 49, 51);
-            hopeRoundButton1.InfoColor = Color.FromArgb(144, 147, 153);
-            hopeRoundButton1.Location = new Point(320, 338);
-            hopeRoundButton1.Name = "hopeRoundButton1";
-            hopeRoundButton1.PrimaryColor = Color.Gold;
-            hopeRoundButton1.Size = new Size(190, 40);
-            hopeRoundButton1.SuccessColor = Color.FromArgb(103, 194, 58);
-            hopeRoundButton1.TabIndex = 0;
-            hopeRoundButton1.Text = "Voltar ao Inicio";
-            hopeRoundButton1.TextColor = Color.Black;
-            hopeRoundButton1.WarningColor = Color.FromArgb(230, 162, 60);
+            btnVoltar_Para_Inicio.BackColor = Color.Transparent;
+            btnVoltar_Para_Inicio.BorderColor = Color.FromArgb(220, 223, 230);
+            btnVoltar_Para_Inicio.ButtonType = ReaLTaiizor.Util.HopeButtonType.Primary;
+            btnVoltar_Para_Inicio.DangerColor = Color.FromArgb(245, 108, 108);
+            btnVoltar_Para_Inicio.DefaultColor = Color.FromArgb(255, 255, 255);
+            btnVoltar_Para_Inicio.Font = new Font("Segoe UI Semibold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnVoltar_Para_Inicio.HoverTextColor = Color.FromArgb(48, 49, 51);
+            btnVoltar_Para_Inicio.InfoColor = Color.FromArgb(144, 147, 153);
+            btnVoltar_Para_Inicio.Location = new Point(320, 338);
+            btnVoltar_Para_Inicio.Name = "btnVoltar_Para_Inicio";
+            btnVoltar_Para_Inicio.PrimaryColor = Color.Gold;
+            btnVoltar_Para_Inicio.Size = new Size(190, 40);
+            btnVoltar_Para_Inicio.SuccessColor = Color.FromArgb(103, 194, 58);
+            btnVoltar_Para_Inicio.TabIndex = 0;
+            btnVoltar_Para_Inicio.Text = "Voltar ao Inicio";
+            btnVoltar_Para_Inicio.TextColor = Color.Black;
+            btnVoltar_Para_Inicio.WarningColor = Color.FromArgb(230, 162, 60);
+            btnVoltar_Para_Inicio.Click += btnVoltar_Para_Inicio_Click;
             // 
             // frmFinalizacao
             // 
@@ -89,7 +89,7 @@
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.Black;
             ClientSize = new Size(800, 450);
-            Controls.Add(hopeRoundButton1);
+            Controls.Add(btnVoltar_Para_Inicio);
             Controls.Add(picPedido_Finalizado);
             Controls.Add(hopeFinalizacao);
             FormBorderStyle = FormBorderStyle.None;
@@ -107,6 +107,6 @@
 
         private ReaLTaiizor.Forms.HopeForm hopeFinalizacao;
         private PictureBox picPedido_Finalizado;
-        private ReaLTaiizor.Controls.HopeRoundButton hopeRoundButton1;
+        private ReaLTaiizor.Controls.HopeRoundButton btnVoltar_Para_Inicio;
     }
 }

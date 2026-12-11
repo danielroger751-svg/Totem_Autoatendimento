@@ -1,9 +1,5 @@
 ﻿using System;
-using System.Collections.Generic;
-using System.ComponentModel;
-using System.Data;
 using System.Drawing;
-using System.Text;
 using System.Windows.Forms;
 
 namespace Forms_TotemAutoatendimento.NovaPasta
@@ -13,6 +9,18 @@ namespace Forms_TotemAutoatendimento.NovaPasta
         public ctCategoriaLanche()
         {
             InitializeComponent();
+        }
+
+        public string NomeCategoria
+        {
+            get { return labNomeCategoria.Text; }
+            set { labNomeCategoria.Text = value; }
+        }
+
+        public Image ImagemCategoria
+        {
+            get { return picImagemCategoria.Image; }
+            set { picImagemCategoria.Image = value; }
         }
     }
 }

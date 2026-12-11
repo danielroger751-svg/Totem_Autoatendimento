@@ -14,5 +14,14 @@ namespace Forms_TotemAutoatendimento
         {
             InitializeComponent();
         }
+
+        private void btnVoltar_Para_Inicio_Click(object sender, EventArgs e)
+        {
+            this.Hide();
+            frmTela_Inicio formsInicio = new frmTela_Inicio();
+            formsInicio.ShowDialog();
+
+            this.Close();
+        }
     }
 }

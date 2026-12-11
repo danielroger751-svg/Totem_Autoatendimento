@@ -32,7 +32,7 @@
             hopeMenu = new ReaLTaiizor.Forms.HopeForm();
             hopeRoundButton1 = new ReaLTaiizor.Controls.HopeRoundButton();
             flowHanburguer = new FlowLayoutPanel();
-            flowLayoutPanel3 = new FlowLayoutPanel();
+            flwCategoria = new FlowLayoutPanel();
             btnVoltar_Cardapio = new ReaLTaiizor.Controls.HopeRoundButton();
             picMenu = new PictureBox();
             ((System.ComponentModel.ISupportInitialize)picMenu).BeginInit();
@@ -65,7 +65,7 @@
             hopeRoundButton1.ForeColor = Color.Crimson;
             hopeRoundButton1.HoverTextColor = Color.FromArgb(48, 49, 51);
             hopeRoundButton1.InfoColor = Color.FromArgb(144, 147, 153);
-            hopeRoundButton1.Location = new Point(525, 400);
+            hopeRoundButton1.Location = new Point(543, 400);
             hopeRoundButton1.Name = "hopeRoundButton1";
             hopeRoundButton1.PrimaryColor = Color.Gold;
             hopeRoundButton1.Size = new Size(216, 40);
@@ -83,13 +83,14 @@
             flowHanburguer.Name = "flowHanburguer";
             flowHanburguer.Size = new Size(609, 268);
             flowHanburguer.TabIndex = 2;
+            flowHanburguer.Paint += flowHanburguer_Paint;
             // 
-            // flowLayoutPanel3
+            // flwCategoria
             // 
-            flowLayoutPanel3.Location = new Point(12, 125);
-            flowLayoutPanel3.Name = "flowLayoutPanel3";
-            flowLayoutPanel3.Size = new Size(120, 233);
-            flowLayoutPanel3.TabIndex = 3;
+            flwCategoria.Location = new Point(12, 125);
+            flwCategoria.Name = "flwCategoria";
+            flwCategoria.Size = new Size(120, 233);
+            flwCategoria.TabIndex = 3;
             // 
             // btnVoltar_Cardapio
             // 
@@ -109,6 +110,7 @@
             btnVoltar_Cardapio.Text = "Voltar";
             btnVoltar_Cardapio.TextColor = Color.White;
             btnVoltar_Cardapio.WarningColor = Color.FromArgb(230, 162, 60);
+            btnVoltar_Cardapio.Click += btnVoltar_Cardapio_Click;
             // 
             // picMenu
             // 
@@ -128,7 +130,7 @@
             BackColor = Color.Black;
             ClientSize = new Size(800, 450);
             Controls.Add(btnVoltar_Cardapio);
-            Controls.Add(flowLayoutPanel3);
+            Controls.Add(flwCategoria);
             Controls.Add(flowHanburguer);
             Controls.Add(hopeRoundButton1);
             Controls.Add(picMenu);
@@ -151,7 +153,7 @@
         private ReaLTaiizor.Controls.HopeRoundButton hopeRoundButton1;
         private FlowLayoutPanel flowHanburguer;
         private FlowLayoutPanel flowLayoutPanel2;
-        private FlowLayoutPanel flowLayoutPanel3;
+        private FlowLayoutPanel flwCategoria;
         private ReaLTaiizor.Controls.HopeRoundButton btnVoltar_Cardapio;
         private PictureBox picMenu;
         private PictureBox pictureBox2;

@@ -29,8 +29,8 @@
         private void InitializeComponent()
         {
             pictureBox1 = new PictureBox();
-            this.labNome_Alimento = new Label();
             labValor_Alimento = new Label();
+            labNomeAlimento = new Label();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             SuspendLayout();
             // 
@@ -41,17 +41,6 @@
             pictureBox1.Size = new Size(117, 84);
             pictureBox1.TabIndex = 0;
             pictureBox1.TabStop = false;
-            // 
-            // labNome_Alimento
-            // 
-            this.labNome_Alimento.AutoSize = true;
-            this.labNome_Alimento.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            this.labNome_Alimento.ForeColor = Color.White;
-            this.labNome_Alimento.Location = new Point(51, 101);
-            this.labNome_Alimento.Name = "labNome_Alimento";
-            this.labNome_Alimento.Size = new Size(40, 15);
-            this.labNome_Alimento.TabIndex = 1;
-            this.labNome_Alimento.Text = "label1";
             // 
             // labValor_Alimento
             // 
@@ -64,13 +53,22 @@
             labValor_Alimento.TabIndex = 2;
             labValor_Alimento.Text = "label2";
             // 
+            // labNomeAlimento
+            // 
+            labNomeAlimento.AutoSize = true;
+            labNomeAlimento.Location = new Point(51, 99);
+            labNomeAlimento.Name = "labNomeAlimento";
+            labNomeAlimento.Size = new Size(38, 15);
+            labNomeAlimento.TabIndex = 3;
+            labNomeAlimento.Text = "label2";
+            // 
             // ctrAlimentos
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = SystemColors.ControlDarkDark;
+            Controls.Add(labNomeAlimento);
             Controls.Add(labValor_Alimento);
-            Controls.Add(this.labNome_Alimento);
             Controls.Add(pictureBox1);
             Name = "ctrAlimentos";
             Size = new Size(147, 160);
@@ -84,5 +82,6 @@
         private PictureBox pictureBox1;
         private Label label1;
         private Label labValor_Alimento;
+        private Label labNomeAlimento;
     }
 }

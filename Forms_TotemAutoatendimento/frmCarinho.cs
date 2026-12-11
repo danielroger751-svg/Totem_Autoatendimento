@@ -19,5 +19,15 @@ namespace Forms_TotemAutoatendimento
         {
 
         }
+
+        private void BtnVotar_Carrinho_Click(object sender, EventArgs e)
+        {
+            this.Hide();
+            frmMenu formsMenu = new frmMenu();
+            formsMenu.ShowDialog();
+            this.Close();
+        }
+
+       
     }
 }
